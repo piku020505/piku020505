@@ -19,7 +19,7 @@ I work on product and growth analytics: finding where users drop off, what makes
 </tr>
 </table>
 
-Also: [FillGuard](https://github.com/piku020505/fillguard), catching a drifting filler head on a production line in minutes instead of hours ([try the control chart](https://piku020505.github.io/fillguard/)). Two more live dashboards: [EventPassIQ](https://piku020505.github.io/EventPassIQ/) for a college fest's wristband sales, and [SupplySphere](https://piku020505.github.io/SupplySphere-AI/) for a supply chain control desk.
+Also: [FillGuard](https://github.com/piku020505/fillguard), catching a drifting filler head on a production line in minutes instead of hours ([try the control chart](https://piku020505.github.io/fillguard/)). More live dashboards: [PayPulse](https://piku020505.github.io/paypulse-ai/) for which UPI app fails and when, [EventPassIQ](https://piku020505.github.io/EventPassIQ/) for a college fest's wristband sales, and [SupplySphere](https://piku020505.github.io/SupplySphere-AI/) for a supply chain control desk.
 
 Most datasets here are simulated, and each README says so. The point is the method.
 
