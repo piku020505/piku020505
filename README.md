@@ -21,6 +21,8 @@ I work on product and growth analytics: finding where users drop off, what makes
 
 Also: [FillGuard](https://github.com/piku020505/fillguard), catching a drifting filler head on a production line in minutes instead of hours ([try the control chart](https://piku020505.github.io/fillguard/)). More live dashboards: [PayPulse](https://piku020505.github.io/paypulse-ai/) for which UPI app fails and when, [EventPassIQ](https://piku020505.github.io/EventPassIQ/) for a college fest's wristband sales, and [SupplySphere](https://piku020505.github.io/SupplySphere-AI/) for a supply chain control desk.
 
+Also runnable in the browser, no install: [AeroTrace](https://piku020505.github.io/aerotrace/) works back from air-quality station readings to where a gas leak started and how big it is. [CIP Optimiser](https://piku020505.github.io/cip-optimiser/) finds a cheaper clean-in-place recipe that still meets the cleaning standard. [The Hub Bias Files](https://piku020505.github.io/The-Hub-Bias-Files/) tests whether drivers avoid the hard hub, and they don't. [Pizza Sales](https://piku020505.github.io/PIZZA-Sales/) is a year of orders as a filterable dashboard. [IoT anomaly detection](https://piku020505.github.io/Real-Time-Anomaly-Detection-in-IoT-Networks/) scores live device traffic and shows where the model gets it wrong. [Outfit Style Advisor](https://piku020505.github.io/OutfitStyleAdvisor/) reads the colours in an outfit photo. [Spotkit](https://piku020505.github.io/spotkit/) turns a sentence into a product illustration.
+
 Most datasets here are simulated, and each README says so. The point is the method.
 
 ## Tools
