@@ -2,7 +2,22 @@
 
 I work on product and growth analytics: finding where users drop off, what makes them stay, and whether a change actually worked. Final year at BIT Mesra, looking for product analytics, growth and founder's office internships.
 
-## Start here
+## Case Files: 4 business problems, played as games
+
+Each case takes a real public dataset, ends with a memo that makes one recommendation, and turns the answer into a 3D page you can play before you read it. **[Open all four on the Case Files hub ↗](https://case-files-pravin.vercel.app/)**
+
+<table>
+<tr>
+<td width="50%"><a href="https://piku020505.github.io/bangalore-kitchen-gap/"><img src="assets/07-kitchen-wars.jpg" alt="Kitchen Wars"></a><br><sub>FOUNDER'S OFFICE</sub><br><b>Where to open one delivery kitchen in Bangalore</b><br>Of 30 Kerala outlets delivering into Kalyan Nagar, none is rated 4.0+. Drop your kitchen on a 3D city built from 9,355 Zomato outlets and get a founder score.<br><a href="https://piku020505.github.io/bangalore-kitchen-gap/">▶ Play Kitchen Wars</a> · <a href="https://github.com/piku020505/bangalore-kitchen-gap/blob/main/memo.md">Memo</a> · <a href="https://github.com/piku020505/bangalore-kitchen-gap">Code</a></td>
+<td width="50%"><a href="https://piku020505.github.io/olist-late-deliveries/"><img src="assets/08-parcel-panic.jpg" alt="Parcel Panic"></a><br><sub>STRATEGY &amp; OPS</sub><br><b>What late deliveries really cost a marketplace</b><br>Late orders were 6.8% of 96,470 Olist orders but 32.5% of 1-2★ reviews. Replay 20 months of trucks across Brazil, then fund one fix and see what it saves.<br><a href="https://piku020505.github.io/olist-late-deliveries/">▶ Play Parcel Panic</a> · <a href="https://github.com/piku020505/olist-late-deliveries/blob/main/memo.md">Memo</a> · <a href="https://github.com/piku020505/olist-late-deliveries">Code</a></td>
+</tr>
+<tr>
+<td><a href="https://piku020505.github.io/instacart-habits/"><img src="assets/09-shopper-orbit.jpg" alt="Shopper Orbit"></a><br><sub>GROWTH &amp; CRM</sub><br><b>Turning early grocery orders into a weekly habit</b><br>Shoppers whose 2nd order came within 7 days became weekly regulars 46% of the time, against 10% after 30+ days. Built on 3.4M Instacart orders, with an A/B test plan.<br><a href="https://piku020505.github.io/instacart-habits/">▶ Play Shopper Orbit</a> · <a href="https://github.com/piku020505/instacart-habits/blob/main/memo.md">Memo</a> · <a href="https://github.com/piku020505/instacart-habits">Code</a></td>
+<td><a href="https://piku020505.github.io/noisefit-review-roadmap/"><img src="assets/10-noisefit.jpg" alt="Swipe the Complaints"></a><br><sub>PRODUCT</sub><br><b>From app reviews to a roadmap: NoiseFit</b><br>Paywall complaints went from 17% to 57% of 1-2★ Play Store reviews while pairing and sync got fixed. Ends in a ranked roadmap and a PRD.<br><a href="https://piku020505.github.io/noisefit-review-roadmap/">▶ Play Swipe the Complaints</a> · <a href="https://github.com/piku020505/noisefit-review-roadmap/blob/main/memo.md">Memo</a> · <a href="https://github.com/piku020505/noisefit-review-roadmap">Code</a></td>
+</tr>
+</table>
+
+## Product and growth analytics
 
 <table>
 <tr>
@@ -10,8 +25,8 @@ I work on product and growth analytics: finding where users drop off, what makes
 <td width="50%"><a href="https://piku020505.github.io/shiporskip/"><img src="assets/02-shiporskip.jpg" alt="ShipOrSkip"></a><br><b><a href="https://github.com/piku020505/shiporskip">ShipOrSkip</a></b><br>Is this A/B test result safe to ship? An engine with SRM checks, CUPED and guardrails.<br><a href="https://piku020505.github.io/shiporskip/">Try it live</a> · <a href="https://github.com/piku020505/shiporskip">Code</a></td>
 </tr>
 <tr>
-<td><a href="https://piku020505.github.io/composio-app-research/"><img src="assets/03-composio.jpg" alt="Composio app research"></a><br><b><a href="https://github.com/piku020505/composio-app-research">Composio app research</a></b><br>Which of 100 apps can an AI agent connect to today? Agent pipeline with four verification loops.<br><a href="https://piku020505.github.io/composio-app-research/">Try it live</a> · <a href="https://github.com/piku020505/composio-app-research">Code</a></td>
 <td><a href="https://piku020505.github.io/RetainIntel-AI-CRM/"><img src="assets/04-retention.jpg" alt="RetainIntel"></a><br><b><a href="https://github.com/piku020505/RetainIntel-AI-CRM">RetainIntel</a></b><br>Which customers are about to leave, and who should we win back first?<br><a href="https://piku020505.github.io/RetainIntel-AI-CRM/">Try it live</a> · <a href="https://github.com/piku020505/RetainIntel-AI-CRM">Code</a></td>
+<td><a href="https://piku020505.github.io/composio-app-research/"><img src="assets/03-composio.jpg" alt="Composio app research"></a><br><b><a href="https://github.com/piku020505/composio-app-research">Composio app research</a></b><br>Which of 100 apps can an AI agent connect to today? Agent pipeline with four verification loops.<br><a href="https://piku020505.github.io/composio-app-research/">Try it live</a> · <a href="https://github.com/piku020505/composio-app-research">Code</a></td>
 </tr>
 <tr>
 <td><a href="https://piku020505.github.io/portfolio/#/zepto"><img src="assets/05-profitplus.jpg" alt="Profit+ case study"></a><br><b><a href="https://github.com/piku020505/portfolio">Profit+ case study</a></b><br>Can quick-commerce orders pay for themselves? Prototypes and a unit-economics check.<br><a href="https://piku020505.github.io/portfolio/#/zepto">Try it live</a> · <a href="https://github.com/piku020505/portfolio">Code</a></td>
@@ -19,16 +34,23 @@ I work on product and growth analytics: finding where users drop off, what makes
 </tr>
 </table>
 
-Also: [FillGuard](https://github.com/piku020505/fillguard), catching a drifting filler head on a production line in minutes instead of hours ([try the control chart](https://piku020505.github.io/fillguard/)). More live dashboards: [PayPulse](https://piku020505.github.io/paypulse-ai/) for which UPI app fails and when, [EventPassIQ](https://piku020505.github.io/EventPassIQ/) for a college fest's wristband sales, and [SupplySphere](https://piku020505.github.io/SupplySphere-AI/) for a supply chain control desk.
+## Ops and data pages you can open in the browser
 
-Most datasets here are simulated, and each README says so. The point is the method.
+- [PayPulse](https://piku020505.github.io/paypulse-ai/): which UPI app fails, and at what hour.
+- [The Hub Bias Files](https://piku020505.github.io/The-Hub-Bias-Files/): do drivers avoid the hard hub? A permutation test says they don't.
+- [FillGuard](https://piku020505.github.io/fillguard/): catching a drifting filler head on a production line in minutes instead of hours.
+- [CIP Optimiser](https://piku020505.github.io/cip-optimiser/): a cheaper clean-in-place recipe that still meets the cleaning standard.
+- [AeroTrace](https://piku020505.github.io/aerotrace/): working back from air-quality readings to where a gas leak started.
+- [Pizza Sales](https://piku020505.github.io/PIZZA-Sales/), [EventPassIQ](https://piku020505.github.io/EventPassIQ/), [SupplySphere](https://piku020505.github.io/SupplySphere-AI/), [IoT anomaly detection](https://piku020505.github.io/Real-Time-Anomaly-Detection-in-IoT-Networks/), [Outfit Style Advisor](https://piku020505.github.io/OutfitStyleAdvisor/), [Spotkit](https://piku020505.github.io/spotkit/).
+
+The four Case Files use real public data (Zomato, Olist, Instacart, Google Play). Several older projects use simulated data, and each README says so.
 
 ## Tools
 
-SQL (DuckDB, SQLite) · Python (pandas, statsmodels, SciPy, scikit-learn) · Excel · Power BI · Streamlit
+SQL (DuckDB, SQLite) · Python (pandas, statsmodels, SciPy, scikit-learn) · Excel · Power BI · Streamlit · three.js
 
 ## Elsewhere
 
 Industrial trainee at IOCL Guwahati Refinery (QC lab). District Coordinator, Rotaract Club of BIT Mesra.
 
-[LinkedIn](https://www.linkedin.com/in/pravin-kumar-mahato) · [Portfolio](https://piku020505.github.io/portfolio/) · kumar02pravin@gmail.com
+[LinkedIn](https://www.linkedin.com/in/pravin-kumar-mahato) · [Case Files](https://case-files-pravin.vercel.app/) · [Portfolio](https://piku020505.github.io/portfolio/) · kumar02pravin@gmail.com
