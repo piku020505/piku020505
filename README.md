@@ -2,6 +2,25 @@
 
 I work on product and growth analytics: finding where users drop off, what makes them stay, and whether a change actually worked. Final year at BIT Mesra, looking for product analytics, growth and founder's office internships.
 
+## Start with these three
+
+<table>
+<tr>
+<td width="55%"><a href="https://honest-checkout-delta.vercel.app"><img src="assets/11-elevenish.jpg" alt="11 pm. You're hungry."></a></td>
+<td><b>Elevenish</b><br>A late-night food delivery app I built to run a live experiment on how students order. It is a mock-up, so nothing is charged and no food comes. Open since 27 December 2026.<br><br><a href="https://honest-checkout-delta.vercel.app"><b>Order something ↗</b></a> (one minute, 18+)</td>
+</tr>
+<tr>
+<td width="55%"><a href="https://wrong-leak.vercel.app"><img src="assets/12-wrong-leak.jpg" alt="You're fixing the wrong leak"></a></td>
+<td><b>The wrong leak</b><br>A test-prep app loses about a fifth of its new learners at question 6. I followed 297,915 learners through 131 million actions, and I would fix a later step instead.<br><br><a href="https://wrong-leak.vercel.app"><b>Read the review ↗</b></a> · <a href="https://github.com/piku020505/wrong-leak/blob/main/MEMO.md">Memo</a> · <a href="https://github.com/piku020505/wrong-leak">Code</a></td>
+</tr>
+<tr>
+<td width="55%"><a href="https://would-it-win-again.vercel.app"><img src="assets/13-would-it-win-again.jpg" alt="1 in 4 winners lost the rematch"></a></td>
+<td><b>Would it win again?</b><br>Upworthy ran some A/B tests twice. Of 107 clear winners, 1 in 4 was behind the second time, and on average they kept 39% of their first lead. Check your own test in the calculator.<br><br><a href="https://would-it-win-again.vercel.app"><b>See all 107 tests ↗</b></a> · <a href="https://github.com/piku020505/would-it-win-again/blob/main/LAUNCH_POLICY.md">Launch policy</a> · <a href="https://github.com/piku020505/would-it-win-again">Code</a></td>
+</tr>
+</table>
+
+<sub>Food photos on the phone screen by <a href="https://www.flickr.com/photos/andr3/8042027844/">André Luís</a>, <a href="https://www.flickr.com/photos/105392694@N02/13423383565">Ivana Sokolović</a>, <a href="https://www.flickr.com/photos/suzettesuzette/3863098026">Suzette</a> and <a href="https://www.flickr.com/photos/glossmania/20739081996">Yvette Tan</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped.</sub>
+
 ## Case Files: 4 business problems, played as games
 
 Each case takes a real public dataset, ends with a memo that makes one recommendation, and turns the answer into a 3D page you can play before you read it. **[Open all four on the Case Files hub ↗](https://case-files-pravin.vercel.app/)**
@@ -43,7 +62,7 @@ Each case takes a real public dataset, ends with a memo that makes one recommend
 - [AeroTrace](https://piku020505.github.io/aerotrace/): working back from air-quality readings to where a gas leak started.
 - [Pizza Sales](https://piku020505.github.io/PIZZA-Sales/), [EventPassIQ](https://piku020505.github.io/EventPassIQ/), [SupplySphere](https://piku020505.github.io/SupplySphere-AI/), [IoT anomaly detection](https://piku020505.github.io/Real-Time-Anomaly-Detection-in-IoT-Networks/), [Outfit Style Advisor](https://piku020505.github.io/OutfitStyleAdvisor/), [Spotkit](https://piku020505.github.io/spotkit/).
 
-The four Case Files use real public data (Zomato, Olist, Instacart, Google Play). Several older projects use simulated data, and each README says so.
+The wrong leak, Would it win again? and the four Case Files use real public data (EdNet, Upworthy, Zomato, Olist, Instacart, Google Play). Several older projects use simulated data, and each README says so.
 
 ## Tools
 
